@@ -167,9 +167,11 @@ print(lecturer2)
 
 print(f"\n{student1.name} > {student2.name}: {student1 > student2}")
 print(f"{student1.name} < {student2.name}: {student1 < student2}")
+print(f"{student1.name} == {student2.name}: {student1 == student2}")
 
 print(f"\n{lecturer1.name} > {lecturer2.name}: {lecturer1 > lecturer2}")
 print(f"{lecturer1.name} < {lecturer2.name}: {lecturer1 < lecturer2}")
+print(f"{lecturer1.name} == {lecturer2.name}: {lecturer1 == lecturer2}")
 
 def average_grade_for_students(students_list, course_name):
     '''
